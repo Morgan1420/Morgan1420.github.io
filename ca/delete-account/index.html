@@ -39,12 +39,9 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:url" content="https://bitspace.es/ca" />
-    <meta name="twitter:title" content="BitSpace - Benestar Digital | Cuida la teva mascota digital" />
-    <meta
-      name="twitter:description"
-      content="Cuida la teva mascota digital i millora els teus hàbits de salut. El teu Bit evoluciona amb el teu progrés real."
-    />
+    <meta name="twitter:url" content="https://bitspace.es/ca/delete-account" />
+    <meta name="twitter:title" content="Eliminar el teu compte | BitSpace" />
+    <meta name="twitter:description" content="Sol·licita l’eliminació definitiva del teu compte de BitSpace (com.bitspace) i totes les dades en cascada directament des del web o des de l’app." />
     <meta name="twitter:image" content="https://bitspace.es/favicon.png?v=2" />
 
     <!-- Language Alternates -->
@@ -63,46 +60,8 @@
     <!-- Preconnect for performance -->
     <link rel="preconnect" href="https://www.youtube.com" />
     <link rel="dns-prefetch" href="https://www.youtube.com" />
-    <link rel="preconnect" href="https://www.googletagmanager.com" />
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3X7494MV60"></script>
-    <script>
-      window.dataLayer = window.dataLayer || []
-      function gtag() {
-        dataLayer.push(arguments)
-      }
-      gtag('js', new Date())
-      gtag('config', 'G-3X7494MV60')
-    </script>
 
     <!-- Schema.org Structured Data -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "BitSpace",
-        "applicationCategory": "HealthApplication",
-        "operatingSystem": "iOS, Android",
-        "description": "BitSpace és una aplicació mòbil que t'ajuda a millorar els teus hàbits de salut cuidant una mascota digital. Millora el teu benestar mentre el teu Bit creix feliç.",
-        "url": "https://bitspace.es",
-        "author": {
-          "@type": "Organization",
-          "name": "BitSpace Team",
-          "email": "info@bitspace.es"
-        },
-        "offers": {
-          "@type": "Offer",
-          "price": "0",
-          "priceCurrency": "EUR"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "ratingCount": "150"
-        }
-      }
-    </script>
 
     <script type="application/ld+json">
       {
@@ -134,11 +93,11 @@
         }
       })()
     </script>
-    <script type="module" crossorigin src="/assets/index-k3hm55Ua.js"></script>
+    <script type="module" crossorigin src="/assets/index-CaMm1VC_.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/vue-vendor-BpRo7XbW.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-DYXbQ29W.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-0tN24XSw.css">
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app"><main style="max-width:860px;margin:0 auto;padding:32px 20px;font-family:system-ui,-apple-system,sans-serif;color:#18181b;line-height:1.65"><nav aria-label="Legal navigation" style="margin-bottom:20px;font-size:14px"><a href="/ca/delete-account" style="margin-right:10px;color:#18181b;font-weight:700">CA</a><a href="/es/delete-account" style="margin-right:10px;color:#18181b;font-weight:700">ES</a><a href="/en/delete-account" style="margin-right:10px;color:#18181b;font-weight:700">EN</a> | <a href="/ca/privacy" style="margin:0 8px">Privacy</a> · <a href="/ca/terms" style="margin:0 8px">Terms</a> · <a href="/ca/delete-account" style="margin:0 8px">Delete Account</a></nav><h1>Eliminar el teu compte de BitSpace</h1><p>Pots suprimir permanentment el teu compte (com.bitspace) i totes les dades associades des de la mateixa aplicació o directament des d’aquesta pàgina web, sense necessitat de tenir l’app instal·lada.</p><p><strong>Última actualització:</strong> 2026-12-05 · com.bitspace · <a href="mailto:info@bitspace.es">info@bitspace.es</a></p><section><h2>Via 1 · Des de l’app — Eliminació immediata a l’aplicació</h2><ol><li>Obre BitSpace al teu mòbil Android i inicia sessió.</li><li>Ves a Perfil → El meu compte → Eliminar el meu compte.</li><li>Confirma la supressió definitiva. S’executarà a l’instant.</li></ol></section><section><h2>Via 2 · Des d’aquesta web (sense tenir l’app) — Eliminació directa o sol·licitud assistida per correu</h2><p>Pots autenticar-te ara mateix contra https://api.bitspace.es/api/v1 (correu + contrasenya o Google) o enviar una sol·licitud escrita a info@bitspace.es si no recordes les credencials.</p><p><a href="mailto:info@bitspace.es">Obrir correu preemplenat cap a info@bitspace.es (info@bitspace.es)</a></p></section><section><h2>Sol·licitud directa per correu electrònic (info@bitspace.es)</h2><p>Si el navegador bloqueja la petició directa, fas servir compte de Google sense accés web o no recordes la contrasenya, envia la sol·licitud des del teu correu registrat. Termini màxim de resposta i supressió: màxim 7 dies hàbils (sempre menys de 30 dies conforme al RGPD).</p></section><section><h2>Quines dades s’eliminen i en quin termini</h2><ul><li><strong>Via app o API web directa:</strong> Eliminació física immediata</li><li><strong>Sol·licitud a info@bitspace.es:</strong> Màx. 7 dies hàbils (&lt; 30 dies RGPD)</li></ul><h3>Dades eliminades físicament en cascada (ON DELETE CASCADE a PostgreSQL):</h3><ul><li>Perfil i credencials: usuaris (correu, nom, @nom_usuari, contrasenya hash bcrypt, telèfon) i tokens de refresc (tokens_refresc).</li><li>Preferències i dispositius: preferencies_usuari, dispositius registrats i configuració d’eines (dispositius_usuari), i tokens push FCM (dispositius_push).</li><li>Benestar digital i activitat: límits diaris d’apps (limits_apps_usuari), activitat digital diària i desbloquejos (activitat_digital_diaria, desbloquejos_diaris), hàbits reals (activitat_real), registre d’intervencions i motius escrits (registre_intervencions), històric de salut (historic_salut_digital) i reptes (estat_reptes_usuari).</li><li>Bit, habitació i economia virtual: mascota Bit (bits), habitació (rooms), mobles/favorits/accessoris (furniture_user, mobles_favorits_usuari, accessoris_usuari), cartera i transaccions virtuals (cartera_usuari, transaccions_economia).</li><li>Social i moderació: amistats (amistats), bloquejos (bloquejos_usuaris) i reports vinculats (reports_usuaris).</li></ul><h3>Registres tècnics mínims i llista d’espera web:</h3><ul><li>Els registres operatius de seguretat i auditoria tècnica del servidor (logs d’accés HTTP/CloudWatch sense dades personals actives) es roten i expiren automàticament segons retenció estàndard d’infraestructura.</li><li>La llista d’espera informativa del web bitspace.es (waitlist per email) és independent del compte de l’app: si també t’hi vas apuntar i vols donar-te de baixa, fes-ho a bitspace.es/ca/unsubscribe.</li></ul><p><a href="/ca/unsubscribe">bitspace.es/ca/unsubscribe</a></p></section></main></div>
   </body>
 </html>
