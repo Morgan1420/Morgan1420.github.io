@@ -9,11 +9,8 @@
     <title>BitSpace</title>
     <script>
       // Script para manejar redirección de rutas en GitHub Pages
-      // Guarda la ruta actual (y el referrer externo si existe) y redirige al index.html
+      // Guarda la ruta actual y redirige al index.html
       sessionStorage.redirect = location.href;
-      if (document.referrer) {
-        sessionStorage.redirectReferrer = document.referrer;
-      }
     </script>
     <meta http-equiv="refresh" content="0;URL='/'">
   </head>
