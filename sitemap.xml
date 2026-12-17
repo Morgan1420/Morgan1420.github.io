@@ -109,6 +109,87 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://bitspace.es/en/recursos"/>
   </url>
   <url>
+    <loc>https://bitspace.es/ca/privacy</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://bitspace.es/ca/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bitspace.es/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bitspace.es/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://bitspace.es/es/privacy</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://bitspace.es/ca/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bitspace.es/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bitspace.es/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://bitspace.es/en/privacy</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://bitspace.es/ca/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bitspace.es/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bitspace.es/en/privacy"/>
+  </url>
+  <url>
+    <loc>https://bitspace.es/ca/terms</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://bitspace.es/ca/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bitspace.es/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bitspace.es/en/terms"/>
+  </url>
+  <url>
+    <loc>https://bitspace.es/es/terms</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://bitspace.es/ca/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bitspace.es/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bitspace.es/en/terms"/>
+  </url>
+  <url>
+    <loc>https://bitspace.es/en/terms</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://bitspace.es/ca/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bitspace.es/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bitspace.es/en/terms"/>
+  </url>
+  <url>
+    <loc>https://bitspace.es/ca/delete-account</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://bitspace.es/ca/delete-account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bitspace.es/es/delete-account"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bitspace.es/en/delete-account"/>
+  </url>
+  <url>
+    <loc>https://bitspace.es/es/delete-account</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://bitspace.es/ca/delete-account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bitspace.es/es/delete-account"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bitspace.es/en/delete-account"/>
+  </url>
+  <url>
+    <loc>https://bitspace.es/en/delete-account</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://bitspace.es/ca/delete-account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://bitspace.es/es/delete-account"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bitspace.es/en/delete-account"/>
+  </url>
+  <url>
     <loc>https://bitspace.es/ca/recursos/guia-antiprocrastinacion-sin-bloqueos-rigidos</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
